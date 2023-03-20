@@ -1,1 +1,1 @@
-Welcome to the cript-excel-uploader wiki!
+# Welcome to the CRIPT Excel Uploader wiki!
