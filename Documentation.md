@@ -69,3 +69,8 @@ To run mkdocs locally follow these steps:
    * `pip install -r requirements_docs.txt`
 2. Start server
    * in the terminal type: `mkdocs serve`
+
+## CRIPT Excel Template
+The documentation pulls the CRIPT Excel Uploader template and all the executables from the latest release's assets
+* **latest release:** https://github.com/C-Accel-CRIPT/cript-excel-uploader/releases/latest
+    * **Windows Executable:** https://github.com/C-Accel-CRIPT/cript-excel-uploader/releases/latest/download/excel_uploader_windows.exe
