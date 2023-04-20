@@ -26,6 +26,7 @@
 
 ---
 
+
 ## Process
 * [process property](https://criptapp.org/keys/process-property-key/)
     * `property`
@@ -39,8 +40,8 @@
 * [process property](https://criptapp.org/keys/process-property-key/) : [condition](https://criptapp.org/keys/condition-key/)
     * `property: condition`
 
-
 ---
+
 
 ## Software Configuration
 * [algorithm](https://criptapp.org/keys/algorithm-key/)
@@ -56,6 +57,8 @@
     * `relation`
 
 ---
+
+
 ## Computational_Process
 * relation
 
@@ -81,9 +84,12 @@
     * `relation`
 
 * ingredient: [quantity](https://criptapp.org/keys/quantity-key/)
-    * `relation: quantity` ?
+    * `relation: quantity` or `relation` ?
+
+* software_configuration
+    * `relation` ?
 
 
-
+---
 ## Reference
 * [data model diagram](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf#page=17)
