@@ -43,18 +43,32 @@
 ---
 
 
-## Software Configuration
-* [algorithm](https://criptapp.org/keys/algorithm-key/)
-   * `algorithm`
+## Software Configuration Sheet
+* [algorithm](https://criptapp.org/keys/algorithm-key/) ✅ 
+
+| algorithm                        |
+|----------------------------------|
+| advanced_sampling                |
+| no units                         |
+| pick an algorithm from this link |
+
+
+
 
 * [algorithm](https://criptapp.org/keys/algorithm-key/) : [parameter](https://criptapp.org/keys/parameter-key/)
-    * `algorithm: parameter`
+    * `algorithm: parameter` ✅ 
+
+
 
 * [algorithm](https://criptapp.org/keys/algorithm-key/): citation
-    * `algorithm: relation`
-
-* citation
     * `relation`
+
+| relation                                 |
+|------------------------------------------|
+| algorithm:citation                       |
+| no units                                 |
+| pick from *name column of citation sheet |
+
 
 ---
 
@@ -69,7 +83,7 @@
 
 
 * [property](https://criptapp.org/keys/computational-process-property-key/)
-    * `property`
+    * `property` ✅ 
 
 * [condition](https://criptapp.org/keys/condition-key/)
     * `condition`
