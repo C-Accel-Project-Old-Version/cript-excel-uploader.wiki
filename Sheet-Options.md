@@ -1,3 +1,5 @@
+> NOTE: This is a simple rough draft for developers to plan the vocabulary autofill, and can be deleted soon
+
 ## Material Possible Categories
 * [material identifiers](https://criptapp.org/keys/material-identifier-key/)
     * `identifier`
