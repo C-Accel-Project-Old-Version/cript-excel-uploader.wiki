@@ -2,7 +2,7 @@
 
 ## Checklist
 - [ ] add release notes
-= [ ] compile GUI for Windows, Mac, and Linux and upload artifact if possible as release assets
+- [ ] compile GUI for Windows, Mac, and Linux and upload artifact if possible as release assets
      - Unzip the artifact on local computer for Windows to allow users to download and use. 
          > Giving the user something to unzip gives them another obstacle and a chance to have friction. We can just quickly and easily remove that by unzipping it ourselves.
 - [ ] add `CRIPT Excel Template` to work with that program
