@@ -1,1 +1,3 @@
 Multiple workflows to compile the GUI on multiple platforms
+
+> More documentation coming soon ...
