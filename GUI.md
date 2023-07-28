@@ -13,12 +13,11 @@ The package being used to make the GUI is called [eel](https://github.com/python
 bootstrap css, and plain JS to run it in Chrome app mode. The python file that controls the GUI is gui_main.py and all
 UI code is located in src/web/
 
-### Graphics
+## Graphics
 For the graphics I am downloading them from [undraw.co](https://undraw.co/), and placing them in src/web/assets/
 The condensed CRIPT logo used for the executable icon is placed in src/assets/
 
 ## How to compile to an executable
-
 ### Windows
 
 The way that I have used to compile in the past has been with the following steps
@@ -45,7 +44,7 @@ The way that I have used to compile in the past has been with the following step
 ## CI/CD
 There is CD that will compile the GUI on 3 different OS (windows, Mac, Ubuntu) and spit out the fully compiled executable as an artifact that can be grabbed and put on the releases page and later linked to in the documentation.
 
-### Where to find GitHub workflow code
+### Where to find CI/CD code
 * `.github/workflows/pyinstaller_gui_mac.yaml`
 * `.github/workflows/pyinstaller_gui_ubuntu.yaml`
 * `.github/workflows/pyinstaller_gui_windows.yaml`
