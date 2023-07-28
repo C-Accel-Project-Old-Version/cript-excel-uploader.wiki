@@ -17,7 +17,7 @@ UI code is located in src/web/
 For the graphics I am downloading them from [undraw.co](https://undraw.co/), and placing them in src/web/assets/
 The condensed CRIPT logo used for the executable icon is placed in `src/assets/`
 
-I am using [pyinstaller](https://pyinstaller.org/en/stable/) to compile the code into an executable 
+I am using [pyinstaller](https://pyinstaller.org/en/stable/) to compile the code into an executable.
 
 ## How to compile to an executable
 ### Windows
