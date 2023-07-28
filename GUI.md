@@ -31,7 +31,7 @@ The way that I have used to compile in the past has been with the following step
 3. compile code to executable
     1. `cd .\src\`
     2. ` python -m eel .\gui_main.py .\web\ --onefile --noconsole --name excel_uploader_gui_windows --icon=.\assets\logo_condensed.ico`
-        1. Note: If you are compiling multiple times and running into issues, please be sure to clean out anything that
+        1. > Note: If you are compiling multiple times and running into issues, please be sure to clean out anything that
            might have been cached that could cause issues. You can try clearing Chrome cache, deleting venv and
            reinstalling dependencies, remove any problematic files or folders
            from `C:\Users\myusername\AppData\Local\Temp` and using [CCleaner](https://www.ccleaner.com/)
